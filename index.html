@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сакартвело — Грузинская кухня</title>
+<style>
+:root{--bg:#1a1713;--card:#29231d;--gold:#e4b96c;--text:#f7f1e7;--muted:#c9bda9}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#453023 0,#1a1713 55%);color:var(--text);font-family:Georgia,'Times New Roman',serif}
+header{text-align:center;padding:56px 18px 34px}.brand{font-size:clamp(34px,6vw,62px);letter-spacing:.12em;color:var(--gold);margin:0}.sub{color:var(--muted);letter-spacing:.18em;text-transform:uppercase;margin-top:12px;font:13px system-ui}
+.hero{max-width:900px;margin:auto;padding:0 20px 34px;text-align:center}.welcome{font-size:clamp(18px,2.4vw,25px);line-height:1.6;color:#eee0cb}.tabs{display:flex;justify-content:center;gap:10px;margin:26px auto}button{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:10px 24px;border-radius:30px;cursor:pointer;font-size:15px}button.active{background:var(--gold);color:#21170e}
+main{max-width:1000px;margin:0 auto;padding:10px 20px 60px}.menu-title{text-align:center;color:var(--gold);font-size:32px;margin:12px 0 28px}.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.category{background:var(--card);border:1px solid #55432e;border-radius:14px;padding:20px 22px}.category h3{color:var(--gold);margin:0 0 14px;font-size:21px}.dish{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #473a2d}.dish:last-child{border-bottom:0}.dishname{line-height:1.4}.price{color:var(--gold);white-space:nowrap;font-size:14px;text-align:right}.qrbox{margin:42px auto 0;text-align:center;background:#f8f4eb;color:#21170e;border-radius:16px;padding:20px;max-width:300px}.qrbox img{width:190px;height:190px}footer{text-align:center;color:var(--muted);padding:24px;font:13px system-ui}[hidden]{display:none!important}
+</style></head>
+<body>
+<header><h1 class="brand">САКАРТВЕЛО</h1><div class="sub">Georgische Küche · грузинская кухня</div></header>
+<section class="hero">
+<p class="welcome" id="welcome-ru">Добро пожаловать в ресторан «Сакартвело»! Мы предлагаем блюда грузинской кухни, приготовленные из свежих продуктов с ароматными специями и зеленью. Рекомендуем попробовать Оджахури — сочное мясо с золотистым картофелем, луком и грузинскими специями. Приятного аппетита!</p>
+<p class="welcome" id="welcome-de" hidden>Willkommen im Restaurant Sakartvelo! Wir servieren georgische Gerichte, die aus frischen Zutaten mit aromatischen Gewürzen und Kräutern zubereitet werden. Wir empfehlen Odschachuri — zartes Fleisch mit goldbraunen Kartoffeln, Zwiebeln und georgischen Gewürzen. Guten Appetit!</p>
+<div class="tabs"><button id="btn-ru" class="active" onclick="setLang('ru')">Русский</button><button id="btn-de" onclick="setLang('de')">Deutsch</button></div></section>
+<main><h2 class="menu-title" id="menu-title">Меню</h2><h2 class="menu-title" id="menu-title-de" hidden>Speisekarte</h2>
+<div class="menu-grid" id="menu-ru">
+<section class="category"><h3>Холодные закуски</h3><div class="dish"><span class="dishname">Пхали из шпината с орехами, гранатом</span><span class="price">180 г · 390 ₽</span></div><div class="dish"><span class="dishname">Баклажаны с ореховой начинкой</span><span class="price">180 г · 420 ₽</span></div></section>
+<section class="category"><h3>Салаты</h3><div class="dish"><span class="dishname">Салат по-грузински (томаты, огурцы, зелень, ореховая заправка)</span><span class="price">250 г · 450 ₽</span></div></section>
+<section class="category"><h3>Горячие блюда</h3><div class="dish"><span class="dishname">Оджахури (свинина, картофель, лук, специи, зелень)</span><span class="price">350 г · 590 ₽</span></div><div class="dish"><span class="dishname">Чахохбили (курица, томаты, лук, зелень)</span><span class="price">300 г · 560 ₽</span></div><div class="dish"><span class="dishname">Хинкали с мясной начинкой</span><span class="price">4 шт. / 360 г · 520 ₽</span></div></section>
+<section class="category"><h3>Выпечка</h3><div class="dish"><span class="dishname">Хачапури по-аджарски</span><span class="price">350 г · 480 ₽</span></div></section>
+<section class="category"><h3>Соусы</h3><div class="dish"><span class="dishname">Ткемали</span><span class="price">50 г · 120 ₽</span></div></section>
+<section class="category"><h3>Десерты</h3><div class="dish"><span class="dishname">Чурчхела</span><span class="price">100 г · 220 ₽</span></div></section>
+<section class="category"><h3>Напитки</h3><div class="dish"><span class="dishname">Лимонад тархун</span><span class="price">300 мл · 190 ₽</span></div><div class="dish"><span class="dishname">Чай с чабрецом</span><span class="price">400 мл · 180 ₽</span></div></section></div>
+<div class="menu-grid" id="menu-de" hidden>
+<section class="category"><h3>Kalte Vorspeisen</h3><div class="dish"><span class="dishname">Pkhali aus Spinat mit Walnüssen und Granatapfel</span><span class="price">180 g · 390 ₽</span></div><div class="dish"><span class="dishname">Auberginen mit Walnussfüllung</span><span class="price">180 g · 420 ₽</span></div></section>
+<section class="category"><h3>Salate</h3><div class="dish"><span class="dishname">Georgischer Salat (Tomaten, Gurken, Kräuter, Walnussdressing)</span><span class="price">250 g · 450 ₽</span></div></section>
+<section class="category"><h3>Warme Gerichte</h3><div class="dish"><span class="dishname">Odschachuri (Schweinefleisch, Kartoffeln, Zwiebeln, Gewürze, Kräuter)</span><span class="price">350 g · 590 ₽</span></div><div class="dish"><span class="dishname">Tschachochbili (Hähnchen, Tomaten, Zwiebeln, Kräuter)</span><span class="price">300 g · 560 ₽</span></div><div class="dish"><span class="dishname">Chinkali mit Fleischfüllung</span><span class="price">4 St. / 360 g · 520 ₽</span></div></section>
+<section class="category"><h3>Gebäck</h3><div class="dish"><span class="dishname">Adscharisches Chatschapuri</span><span class="price">350 g · 480 ₽</span></div></section>
+<section class="category"><h3>Soßen</h3><div class="dish"><span class="dishname">Tkemali</span><span class="price">50 g · 120 ₽</span></div></section>
+<section class="category"><h3>Desserts</h3><div class="dish"><span class="dishname">Tschurtschela</span><span class="price">100 g · 220 ₽</span></div></section>
+<section class="category"><h3>Getränke</h3><div class="dish"><span class="dishname">Estragonlimonade</span><span class="price">300 ml · 190 ₽</span></div><div class="dish"><span class="dishname">Thymiantee</span><span class="price">400 ml · 180 ₽</span></div></section></div>
+<div class="qrbox"><img alt="QR-Code zur zweisprachigen Speisekarte" src="https://api.qrserver.com/v1/create-qr-code/?size=190x190&data=https%3A%2F%2Firutkov52-eng.github.io%2Fsakartvelo_menu.html%2F"><p id="qr-caption">Сканируйте QR-код, чтобы получить меню на русском и немецком.</p><p id="qr-caption-de" hidden>Scannen Sie den QR-Code für die Speisekarte auf Russisch und Deutsch.</p></div></main>
+<footer>Сакартвело · Sakartvelo</footer>
+<script>
+function setLang(lang){const ru=lang==='ru';for(const id of ['welcome-ru','menu-ru','menu-title','qr-caption'])document.getElementById(id).hidden=!ru;for(const id of ['welcome-de','menu-de','menu-title-de','qr-caption-de'])document.getElementById(id).hidden=ru;document.getElementById('btn-ru').classList.toggle('active',ru);document.getElementById('btn-de').classList.toggle('active',!ru);document.documentElement.lang=lang;}
+</script></body></html>
